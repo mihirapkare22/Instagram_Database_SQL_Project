@@ -1,4 +1,4 @@
-# Instagram_Database_SQL_Project
+# Instagram Database SQL Project
 
 The Instagram Database Management System is a relational SQL database project designed to model the core data and relationships of an Instagram-like social media platform.
 
